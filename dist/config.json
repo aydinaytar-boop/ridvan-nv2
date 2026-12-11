@@ -2,8 +2,8 @@
   "version": 1,
   "dynamic": {
     "sabahKamet": "06:30",
-    "duyuruTR": "Bakara 254 İNFAK Ey iman edenler! Alım satım, dostluk ve aracılığın olmadığı bir gün gelip çatmadan Allah’ın size verdiklerinden O’nun için harcama yapın...",
-    "duyuruDE": "Baqara 254 INFAQ O ihr, die ihr glaubt! Gebt von dem, was Allah euch gegeben hat, für Ihn aus, bevor ein Tag kommt, an dem es weder Handel noch Freundschaft noch Fürsprache gibt...",
+    "duyuruTR": "KUMANYA KAMPANYASI... Sofralar kumanyanızla bereketlensin, mazlumlar sevinsin! BİR PAKET 50€",
+    "duyuruDE": "Im Rahmen unserer Nahrungsmittelhilfekampagne verteilen wir Lebensmittelpakete an Zehntausende bedürftige Menschen in Dutzenden von Ländern, sowohl vor dem Ramadan als auch in anderen Monaten des Jahres,Die Kosten für ein Lebensmittelpaket betragen 50 €.",
     "kametSureleri": {
       "ogle": 9,
       "ikindi": 9,
@@ -1168,9 +1168,129 @@
         "ikindi": "13:52",
         "aksam": "16:12",
         "yatsi": "17:47"
+      },
+      "2026-12-26": {
+        "sabah": "05:50",
+        "gunes": "07:37",
+        "ogle": "12:00",
+        "ikindi": "13:52",
+        "aksam": "16:12",
+        "yatsi": "17:47"
+      },
+      "2026-12-27": {
+        "sabah": "05:50",
+        "gunes": "07:38",
+        "ogle": "12:00",
+        "ikindi": "13:53",
+        "aksam": "16:13",
+        "yatsi": "17:48"
+      },
+      "2026-12-28": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:01",
+        "ikindi": "13:54",
+        "aksam": "16:14",
+        "yatsi": "17:49"
+      },
+      "2026-12-29": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:01",
+        "ikindi": "13:55",
+        "aksam": "16:15",
+        "yatsi": "17:49"
+      },
+      "2026-12-30": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:02",
+        "ikindi": "13:55",
+        "aksam": "16:16",
+        "yatsi": "17:50"
+      },
+      "2026-12-31": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:02",
+        "ikindi": "13:56",
+        "aksam": "16:16",
+        "yatsi": "17:51"
+      },
+      "2027-01-01": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:03",
+        "ikindi": "13:57",
+        "aksam": "16:17",
+        "yatsi": "17:52"
+      },
+      "2027-01-02": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:03",
+        "ikindi": "13:58",
+        "aksam": "16:18",
+        "yatsi": "17:53"
+      },
+      "2027-01-03": {
+        "sabah": "05:52",
+        "gunes": "07:38",
+        "ogle": "12:04",
+        "ikindi": "13:59",
+        "aksam": "16:19",
+        "yatsi": "17:54"
+      },
+      "2027-01-04": {
+        "sabah": "05:52",
+        "gunes": "07:38",
+        "ogle": "12:04",
+        "ikindi": "14:00",
+        "aksam": "16:20",
+        "yatsi": "17:54"
+      },
+      "2027-01-05": {
+        "sabah": "05:52",
+        "gunes": "07:38",
+        "ogle": "12:05",
+        "ikindi": "14:01",
+        "aksam": "16:21",
+        "yatsi": "17:55"
+      },
+      "2027-01-06": {
+        "sabah": "05:52",
+        "gunes": "07:38",
+        "ogle": "12:05",
+        "ikindi": "14:02",
+        "aksam": "16:22",
+        "yatsi": "17:56"
+      },
+      "2027-01-07": {
+        "sabah": "05:51",
+        "gunes": "07:38",
+        "ogle": "12:06",
+        "ikindi": "14:03",
+        "aksam": "16:24",
+        "yatsi": "17:57"
+      },
+      "2027-01-08": {
+        "sabah": "05:51",
+        "gunes": "07:37",
+        "ogle": "12:06",
+        "ikindi": "14:04",
+        "aksam": "16:25",
+        "yatsi": "17:58"
+      },
+      "2027-01-09": {
+        "sabah": "05:51",
+        "gunes": "07:37",
+        "ogle": "12:06",
+        "ikindi": "14:05",
+        "aksam": "16:26",
+        "yatsi": "17:59"
       }
     },
-    "lastApiUpdate": "2026-11-25T06:19:41.677Z",
+    "lastApiUpdate": "2026-12-10T16:09:39.372Z",
     "refreshToken": "DB93958E4290BD6F16C4829CCA8B42A4"
   }
 }
