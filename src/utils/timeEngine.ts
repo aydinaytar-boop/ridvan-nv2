@@ -207,8 +207,11 @@ export function resolveOgleTime(takvimOgle: string, now: Date): string {
   // gerçek hesaplanan vaktine bakar.
   if (isWeekend && takvimOgle < "13:00") return "13:00";
 
-  // Pazartesi-Perşembe 12:00 sabitlemesi hâlâ sadece kış saati uygulamasında (Ekim ve sonrası) geçerli.
-  if (winter && month >= 10 && isPztPer) {
+  // Pazartesi-Perşembe 12:00 sabitlemesi sadece kış saati uygulamasında
+  // (Ekim ve sonrası) geçerli. 28 Aralık'tan itibaren takvimdeki gerçek öğle
+  // vakti 12:00'yi geçtiği için sabitleme biter ve takvim vakti gösterilir.
+  const ogleSabitlemeBitti = month === 12 && now.getDate() >= 28;
+  if (winter && month >= 10 && !ogleSabitlemeBitti && isPztPer) {
     return "12:00";
   }
 
